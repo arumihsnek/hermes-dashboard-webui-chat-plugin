@@ -1,0 +1,21 @@
+/* Minimal embed - iframe fills <main>, no extra dashboard chrome */
+.hermes-chat-plugin {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  overflow: hidden;
+}
+
+/* When chat tab is active, remove content area padding */
+.hermes-chat-active main > div:first-child {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Hide the inner content header (page title bar like "CHAT")
+   BUT keep the mobile top bar visible (hamburger menu) */
+.hermes-chat-active header.z-1 {
+  display: none !important;
+}

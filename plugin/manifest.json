@@ -1,0 +1,1 @@
+{"name":"hermes-chat","label":"Chat","description":"Hermes WebUI embebido en el Dashboard","icon":"MessageSquare","version":"1.0.0","tab":{"path":"/hermes-chat","position":"after:status"},"entry":"dist/index.js","css":"dist/style.css","api":"plugin_api.py"}
