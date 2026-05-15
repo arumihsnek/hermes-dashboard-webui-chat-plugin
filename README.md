@@ -23,25 +23,25 @@ This plugin adds a **Chat** tab to the Hermes Dashboard that loads Hermes WebUI 
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    Hermes Dashboard (localhost:9119)              │
-│                                                                   │
-│  ┌─────────────────────┐    ┌──────────────────────────────────┐ │
-│  │  web_server.py      │    │  Plugin: hermes-chat              │ │
-│  │  ─────────────────  │    │  ├─ dist/index.js (React IIFE)   │ │
-│  │  /webui/{path} ─────┼────┼─▶│  ├─ dist/style.css             │ │
-│  │  (proxy → localhost  │    │  └─ plugin_api.py (FastAPI)     │ │
-│  │   :8787)            │    └──────────────────────────────────┘ │
-│  └─────────────────────┘                                         │
-│                                                                   │
-│  ┌─────────────────────────────────────────────────────────────┐ │
-│  │  iframe (same-origin) → /webui/                              │ │
-│  │  ┌───────────────────────────────────────────────────────┐  │ │
-│  │  │  Hermes WebUI (localhost:8787 via proxy)               │  │ │
-│  │  │  ├─ aside.sidebar (sessions, collapsible)             │  │ │
-│  │  │  ├─ main (messages + composer)                        │  │ │
-│  │  │  └─ .mobile-overlay (touch to close)                  │  │ │
-│  │  └───────────────────────────────────────────────────────┘  │ │
-│  └─────────────────────────────────────────────────────────────┘ │
+│                    Hermes Dashboard (localhost:9119)            │
+│                                                                 │
+│  ┌─────────────────────┐    ┌──────────────────────────────────┐│
+│  │  web_server.py      │    │  Plugin: hermes-chat              │
+│  │  ─────────────────  │    │  ├─ dist/index.js (React IIFE)   ││
+│  │  /webui/{path} ─────┼────┼─▶│  ├─ dist/style.css            ││
+│  │  (proxy → localhost │    │  └─ plugin_api.py (FastAPI)      ││
+│  │   :8787)            │    └──────────────────────────────────┘│
+│  └─────────────────────┘                                        │
+│                                                                 │
+│  ┌─────────────────────────────────────────────────────────────┐│
+│  │  iframe (same-origin) → /webui/                             ││
+│  │  ┌───────────────────────────────────────────────────────┐  ││
+│  │  │  Hermes WebUI (localhost:8787 via proxy)              │  ││
+│  │  │  ├─ aside.sidebar (sessions, collapsible)             │  ││
+│  │  │  ├─ main (messages + composer)                        │  ││
+│  │  │  └─ .mobile-overlay (touch to close)                  │  ││
+│  │  └───────────────────────────────────────────────────────┘  ││
+│  └─────────────────────────────────────────────────────────────┘│
 └─────────────────────────────────────────────────────────────────┘
 ```
 
@@ -69,7 +69,7 @@ This plugin adds a **Chat** tab to the Hermes Dashboard that loads Hermes WebUI 
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/YOUR_USER/hermes-dashboard-webui-chat-plugin.git
+git clone https://github.com/arumihsnek/hermes-dashboard-webui-chat-plugin.git
 cd hermes-dashboard-webui-chat-plugin
 bash install.sh
 ```
@@ -157,7 +157,7 @@ hermes-dashboard-webui-chat-plugin/
 
 ```bash
 # Edit plugin
-vim plugin/dist/index.js
+nvim plugin/dist/index.js
 
 # Copy to dashboard
 cp plugin/dist/index.js ~/.hermes/plugins/hermes-chat/dashboard/dist/
@@ -208,10 +208,10 @@ The test script runs the full install/uninstall cycle and verifies:
 
 ## 📄 License
 
-MIT © 2026 [julitointhenight](https://github.com/julitointhenight)
+MIT © 2026 [arumihsnek](https://github.com/arumihsnek)
 
 ## 🙏 Acknowledgments
 
 - [Hermes Agent](https://github.com/nousresearch/hermes-agent) — The AI agent platform this plugin extends
-- [Hermes WebUI](https://github.com/nousresearch/hermes-webui) — The web interface embedded by this plugin
+- [Hermes WebUI](https://github.com/nesquena/hermes-webui) — The web interface embedded by this plugin
 - All contributors and users who helped refine the installation and CSS
